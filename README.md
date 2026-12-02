@@ -1,4 +1,4 @@
-# A to Z Fitness 
+# A to Z Fitness Center
 
 Gym management platform for **A to Z Fitness**, Mehdipatnam, Hyderabad.
 
